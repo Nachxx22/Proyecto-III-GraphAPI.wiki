@@ -5,12 +5,11 @@
 * [Criticalidad](https://github.com/Njdream/Proyecto-III-GraphAPI/projects/3)
 * [Plan de iteraciones](https://github.com/Njdream/Proyecto-III-GraphAPI/projects/2)
 * [Tareas](https://github.com/Njdream/Proyecto-III-GraphAPI/projects/1)
-* [Diagrama de clases]()
+* [Diagrama de clases](https://github.com/Njdream/Proyecto-III-GraphAPI/wiki/Diagrama-de-clases)
 
 
 📌 **Estructuras de la programación**
-* [Features/Historias de usuario]()
-* [Estructuras de datos]()
-* [Diagrama de clases]()
-* [Algoritmos desarrollados]()
-* [Bugs]()
+* [Features/Historias de usuario](https://github.com/Njdream/Proyecto-III-GraphAPI/wiki/Features-Historias-de-usuario)
+* [Estructuras de datos](https://github.com/Njdream/Proyecto-III-GraphAPI/wiki/Estructuras-de-Datos-Generales)
+* [Algoritmos desarrollados](https://github.com/Njdream/Proyecto-III-GraphAPI/wiki/Algoritmos-desarrollados)
+* [Bugs](https://github.com/Njdream/Proyecto-III-GraphAPI/issues)
