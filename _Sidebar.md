@@ -2,9 +2,9 @@
 
 📌 **Planificación y administración del proyecto**
 
-* [Criticalidad]()
-* [Plan de iteraciones]()
-* [Tareas]()
+* [Criticalidad](https://github.com/Njdream/Proyecto-III-GraphAPI/projects/3)
+* [Plan de iteraciones](https://github.com/Njdream/Proyecto-III-GraphAPI/projects/2)
+* [Tareas](https://github.com/Njdream/Proyecto-III-GraphAPI/projects/1)
 * [Diagrama de clases]()
 
 
