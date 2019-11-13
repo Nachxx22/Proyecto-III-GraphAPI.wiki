@@ -28,3 +28,24 @@ Comunicaciones del servidor y creación de archivos Json. Contienen los métodos
 
 ## RESTApplication
 Matricular funciones en un REST API
+
+### Grafos
+
+## Edge
+Crea las uniones entre nodos.
+
+## Graph
+Crea un grafo donde se pueden agregar nodos y hace la búsqueda de los edges y los nodos.
+
+## GraphNode
+Genera los nodos del grafo y añade edges a los grafos.
+
+## Lista
+Lista simplemente enlazada.
+
+## Nodo
+Nodos para la lista enlazada.
+
+## Representation
+
+Se crean todo los objetos y llamadas.
