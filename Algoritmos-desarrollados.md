@@ -1,5 +1,6 @@
 # Servidor
 
+
 ## DB 
 Crear un hasmap del ID y la persona
 
@@ -28,6 +29,8 @@ Comunicaciones del servidor y creación de archivos Json. Contienen los métodos
 
 ## RESTApplication
 Matricular funciones en un REST API
+
+
 
 # Grafos
 
