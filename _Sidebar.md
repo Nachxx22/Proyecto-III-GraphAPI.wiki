@@ -16,7 +16,7 @@
 * [Bugs](https://github.com/Njdream/Proyecto-III-GraphAPI/issues)
 
 📌 **Vitácoras**
-* [Sergio Rios]()
-* [Stephanie Villalta]()
-* [Ignacio Lorenzo]()
-* [Valeria Morales]()
+* [Sergio Rios](https://github.com/Njdream/Proyecto-III-GraphAPI/wiki/Sergio)
+* [Stephanie Villalta](https://github.com/Njdream/Proyecto-III-GraphAPI/wiki/Stephanie)
+* [Ignacio Lorenzo](https://github.com/Njdream/Proyecto-III-GraphAPI/wiki/Ignacio)
+* [Valeria Morales](https://github.com/Njdream/Proyecto-III-GraphAPI/wiki/Valeria)
