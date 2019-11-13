@@ -6,7 +6,7 @@
 4. yo como usuario/a , una vez que se muestren los grafos, quiero poder eliminar grafos para filtrar analisis.
 5. yo como usuario/a, una vez creados los grafos, quiero poder agregar nodos para analizar datos previos con los nuevos.
 6. yo como usuario/a quiero ser capaz de agregar y eliminar aristas para crear nuevos enlaces de analisis.
-7. yo como usuario/a quiero ser capaz de actualizar aristas y grafos para poder más control de las posobles eventualidades que se den en el transcurso de la investigación.
+7. yo como usuario/a quiero ser capaz de actualizar aristas y grafos para poder más control de las posibles eventualidades que se den en el transcurso de la investigación.
 
 ## Features
 
