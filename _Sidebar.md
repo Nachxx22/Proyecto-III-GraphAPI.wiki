@@ -14,3 +14,9 @@
 * [Estructuras de datos](https://github.com/Njdream/Proyecto-III-GraphAPI/wiki/Estructuras-de-Datos-Generales)
 * [Algoritmos desarrollados](https://github.com/Njdream/Proyecto-III-GraphAPI/wiki/Algoritmos-desarrollados)
 * [Bugs](https://github.com/Njdream/Proyecto-III-GraphAPI/issues)
+
+📌 **Vitácoras**
+* [Sergio Rios]()
+* [Stephanie Villalta]()
+* [Ignacio Lorenzo]()
+* [Valeria Morales]()
