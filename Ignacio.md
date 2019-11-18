@@ -14,5 +14,6 @@ Se arreglo el problema, con ayuda de códigos que hacen API y enseñan como mont
 Se inicio a implementar el grafo al API, cambiando la clase persona por un grafo con GraphNode y Edges, para luego poder graficarlo en la web con sigma JS y se empezo a modificar el API para que funcione correctamente con el grafo
 
 * 18/11/2019
+
 Se añadió los errores de búsqueda para grafos con ID invalido y también para los Nodos y edges con ID invalido o que el ID no exista, esto para evitar que las funciones tengan error al buscar con un ID que no existe dentro de las funciones GET,PUT,DELETE.
 
