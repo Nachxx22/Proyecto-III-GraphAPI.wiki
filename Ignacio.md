@@ -15,5 +15,6 @@ Se inicio a implementar el grafo al API, cambiando la clase persona por un grafo
 
 * 18/11/2019
 
-Se añadió los errores de búsqueda para grafos con ID invalido y también para los Nodos y edges con ID invalido o que el ID no exista, esto para evitar que las funciones tengan error al buscar con un ID que no existe dentro de las funciones GET,PUT,DELETE.
+Se añadió los errores de búsqueda para grafos con ID invalido y también para los Nodos y edges con ID invalido o que el ID no exista, esto para evitar que las funciones tengan error al buscar con un ID que no existe dentro de las funciones GET,PUT,DELETE.}
+Se encontro un error donde no se puede añadir un nuevo grafo desde postman (con el formato JSON) debido a como esta creado Graph, GraphNode, Edge, ya que primero se tienen que crear los GraphNodes para poder enlazar los Edge y luego utilizar un metodo de Graph para poder añadir los nodos y que el grafo no se encuentre vacío
 
