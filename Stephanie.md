@@ -22,6 +22,8 @@ Investigación de Sigma js y Postman con servidores en java. Preparar los progra
 
 Reunion grupal. Acomodo y cambios en la programación así como iniciar con la unión entre el servidor y los grafos, con los métodos y clases encargados de los nodos y edges de cada nodo. Por el momento metiendo datos a mano, no con archivo CSV.
 
+Avances co la documentación, practicamente lista, solo es de actualizarla.
+
 - 20.11.2019
 
 Investigación de los problemas recientemente surgidos en la programación. No se pueden agrepar correctamente los grafos, ya que el programa no detenta lo que se le introduce. No se puede confirmar la funcionalidad del mismo por esta misma razón.
