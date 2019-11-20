@@ -8,7 +8,7 @@
 - Inicio de la documentación.
 
 4.11.2019
--reunion grupal, distribución de tareas.
+- Reunion grupal, distribución de tareas.
 
 5.11.2019
 - Investigación de Sigma js y Postman con servidores en java. Preparar los programas para iniciar. Instalar liberty en java, asícomo las librerías necesarias para seguir con el proyecto.
