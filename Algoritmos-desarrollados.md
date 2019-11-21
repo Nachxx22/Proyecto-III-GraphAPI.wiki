@@ -1,13 +1,13 @@
 # Servidor
 
 
-## DB 
+### DB 
 Crear un hasmap del ID y la persona
 
-## GraphResurce 
+### GraphResurce 
 Funciones auxiliares del GraphsResources
 
-## GraphsResource
+### GraphsResource
 
 Comunicaciones del servidor y creación de archivos Json. Contienen los métodos:
 
@@ -27,28 +27,28 @@ Comunicaciones del servidor y creación de archivos Json. Contienen los métodos
   - **Degree**: Ordenamiento de los nodos por su peso.
   - **dijktra**: Encuentra las rutas más cortas.
 
-## RESTApplication
+### RESTApplication
 Matricular funciones en un REST API
 
 
 
 # Grafos
 
-## Edge
+### Edge
 Crea las uniones entre nodos.
 
-## Graph
+### Graph
 Crea un grafo donde se pueden agregar nodos y hace la búsqueda de los edges y los nodos.
 
-## GraphNode
+### GraphNode
 Genera los nodos del grafo y añade edges a los grafos.
 
-## Lista
+### Lista
 Lista simplemente enlazada.
 
-## Nodo
+### Nodo
 Nodos para la lista enlazada.
 
-## Representation
+### Representation
 
 Se crean todo los objetos y llamadas.
