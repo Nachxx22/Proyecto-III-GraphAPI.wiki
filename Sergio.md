@@ -13,7 +13,7 @@ Conexión de la pagina web con API lograda
 * 15-11-19   
 Manejo de datos de csv dentro del API en Java   
 * 17-11-19   
-Resolución de problemas con funciones del API   
+Tratamiento de problemas con funciones del API   
 * 21-11-19   
 Reunión con integrantes del grupo   
 
