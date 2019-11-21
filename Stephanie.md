@@ -30,4 +30,4 @@ Investigación de los problemas recientemente surgidos en la programación. No s
 
 - 21.11.2019
 
-Reunion grupal para poder unir correctamente los grafos con el server y ver más erores que se han derarrollado al rededor del desarrollo del API.
+Reunion grupal para poder unir correctamente los grafos con el server y ver más erores que se han derarrollado al rededor del desarrollo del API. Crear una lista en donde esten los datos y luego enviarla al Api de java por medio de una interfaz, esto porque se necesita ejecutar un método para crear los grafos y no se puede hacer desde JSON, entonces, se creará una lista con los archivos de JSON y luego se enviará a una clase en donde se sacaran los datos. 
