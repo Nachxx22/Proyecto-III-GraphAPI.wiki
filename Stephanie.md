@@ -27,3 +27,7 @@ Avances co la documentación, practicamente lista, solo es de actualizarla.
 - 20.11.2019
 
 Investigación de los problemas recientemente surgidos en la programación. No se pueden agrepar correctamente los grafos, ya que el programa no detenta lo que se le introduce. No se puede confirmar la funcionalidad del mismo por esta misma razón.
+
+- 21.11.2019
+
+Reunion grupal para poder unir correctamente los grafos con el server y ver más erores que se han derarrollado al rededor del desarrollo del API.
