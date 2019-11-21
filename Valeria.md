@@ -7,4 +7,4 @@ By Valeria Morales
 
 20/11/2019  Se actualizo la función para eliminar nodos donde se consiguió que se eliminara el respectivo nodo del grafo y así mismo los edges que tienen relación al nodo eliminado, ya sea como origen o como destino. 
 
-21/11/2019  Se llevo a cabo la tercera reunion de equipo, en esta ocasión se tenia como objetivo unificar el trabajo realizado en JSON con la programación de los grafos en Java. Conjunto a esto se requería realizar arreglos de determinados bugs relacionados a la implementación de JSON. 
+21/11/2019  Se llevo a cabo la tercera reunion de equipo, en esta ocasión se tenia como objetivo unificar el trabajo realizado en JSON con la programación de los grafos en Java. Conjunto a esto se requería realizar arreglos de determinados bugs relacionados a la implementación de JSON. En relación a los grafos se incorporo una función que recolecte listas de tipo JSONArray y los convierta en nuevos elementos de un grafo, ya sean nodos o edges. Tambien se hicieron avances en la documentación JavaDocs.
