@@ -15,7 +15,7 @@
 * [Algoritmos desarrollados](https://github.com/Njdream/Proyecto-III-GraphAPI/wiki/Algoritmos-desarrollados)
 * [Bugs](https://github.com/Njdream/Proyecto-III-GraphAPI/issues)
 
-📌 **Vitácoras**
+📌 **Bitácoras**
 * [Sergio Rios](https://github.com/Njdream/Proyecto-III-GraphAPI/wiki/Sergio)
 * [Stephanie Villalta](https://github.com/Njdream/Proyecto-III-GraphAPI/wiki/Stephanie)
 * [Ignacio Lorenzo](https://github.com/Njdream/Proyecto-III-GraphAPI/wiki/Ignacio)
