@@ -1,4 +1,4 @@
-## Historias de usuario/a
+## Historias de usuario/a 🙋
 
 1. yo como usuario/a quiero poder observar grafos para hacer debidamente los analisis criminológicos.
 2. yo como usuario/a quiero poder importar un archivo CSV para construir un grafo que haga un analisia del contenido.
