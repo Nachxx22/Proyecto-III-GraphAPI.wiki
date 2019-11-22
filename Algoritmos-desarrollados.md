@@ -2,7 +2,7 @@
 
 
 ### DB 
-Crear un hasmap del ID y la persona
+Crear un hashmap del ID y la persona
 
 ### GraphResurce 
 Funciones auxiliares del GraphsResources
