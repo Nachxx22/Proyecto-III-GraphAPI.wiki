@@ -1,2 +1,1 @@
-//diagrama de clases inicial
-//diagrama de clases final
+![](https://github.com/Njdream/Proyecto-III-GraphAPI/blob/stpn/Untitled%20Diagram.png)
