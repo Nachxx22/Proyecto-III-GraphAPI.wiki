@@ -5,11 +5,11 @@
 Crear un hashmap del ID y la persona
 
 ### GraphResurce 
-Funciones auxiliares del GraphsResources
+Esta clase crea funciones auxiliares del GraphsResources
 
 ### GraphsResource
 
-Comunicaciones del servidor y creación de archivos Json. Contienen los métodos:
+Comunicaciones del servidor y creación de archivos Json. Además, se encarga de la tarea de actualizar, eliminar y agregar datos al grafo. Contienen los métodos:
 
   - **VerGrafos**: Observación de grafos con su respectivo estatus en el servidor.
   - **AnadirGrafo**: se envía como respuesta de la solicitud de añadirgrafos.
@@ -28,14 +28,12 @@ Comunicaciones del servidor y creación de archivos Json. Contienen los métodos
   - **dijktra**: Encuentra las rutas más cortas.
 
 ### RESTApplication
-Matricular funciones en un REST API
-
-
+Esta funcion se encarga de matricular funciones en un REST API
 
 # Grafos 🔂
 
 ### Edge
-Crea las uniones entre nodos.
+ Esta clase es la encargada de crear las uniones entre nodos. Esto se le es posible porque tiene los atributos origen destino y distancia.
 
 ### Graph
 Crea un grafo donde se pueden agregar nodos y hace la búsqueda de los edges y los nodos.
