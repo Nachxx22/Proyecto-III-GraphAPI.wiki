@@ -16,4 +16,6 @@ Manejo de datos de csv dentro del API en Java
 Tratamiento de problemas con funciones del API   
 * 21-11-19   
 Reunión con integrantes del grupo   
+* 22-11-19   
+Reunión con integrantes del grupo
 
