@@ -16,3 +16,7 @@ Se actualizo la función para eliminar nodos donde se consiguió que se eliminar
 _**21/11/2019**_  
 
 Se llevo a cabo la tercera reunion de equipo, en esta ocasión se tenia como objetivo unificar el trabajo realizado en JSON con la programación de los grafos en Java. Conjunto a esto se requería realizar arreglos de determinados bugs relacionados a la implementación de JSON. En relación a los grafos se incorporo una función que recolecte listas de tipo JSONArray y los convierta en nuevos elementos de un grafo, ya sean nodos o edges. Tambien se hicieron avances en la documentación JavaDocs.
+
+22/11/2019
+
+Hubo una última reunion del equipo de trabajo en la cual se discutió acerca de las partes faltantes del proyecto. En este caso se busco avanzar en la interfaz de los grafos y en la solución de bugs en el servidor. Durante la reunion también se realizo el anexo de la investigación y se continuo trabajando en los grafos. Posteriormente se buscó finalizar con la documentación y tratar de solucionar los errores al ingresar información desde el servidor a Java. 
