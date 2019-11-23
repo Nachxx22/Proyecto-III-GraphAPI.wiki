@@ -1,4 +1,4 @@
-[Inicio](https://github.com/stphn1117/PII/wiki)
+[Inicio](https://github.com/Njdream/Proyecto-III-GraphAPI/wiki)
 
 📌 **Planificación y administración del proyecto**
 
